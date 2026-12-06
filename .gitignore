@@ -1,0 +1,7 @@
+cv-1page.pdf
+cv-1page.txt
+*.bak
+.venv/
+PROFILE.md
+banned.txt
+avatar.jpg
