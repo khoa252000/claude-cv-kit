@@ -98,3 +98,11 @@ bash .claude/skills/cv-pdf/scripts/render.sh mycompany/cv-1page.html --max-pages
 ## License
 
 MIT
+
+## Example
+
+`examples/alex-tran/` holds a fictional CV built from the template: the HTML source and the rendered [`Alex_Tran_CV.pdf`](examples/alex-tran/Alex_Tran_CV.pdf). Render it yourself to check your setup:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .claude\skills\cv-pdf\scripts\render.ps1 examples\alex-tran\cv-1page.html -MaxPages 1
+```
