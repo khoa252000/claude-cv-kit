@@ -48,6 +48,7 @@ fix, re-render, your OK --- <Name>_CV_<Company>.pdf
     cv-reviewer.md           recruiter + ATS parser + hiring engineer
     project-miner.md         pulls CV evidence out of project folders
     job-market-researcher.md keywords and salary bands for a target role
+  skills/test-prep/SKILL.md  practice coach for online assessments and interviews (practice only)
 PROFILE.example.md           the knowledge base template
 CLAUDE.md                    project instructions for Claude Code
 ```
@@ -106,3 +107,7 @@ MIT
 ```powershell
 powershell -ExecutionPolicy Bypass -File .claude\skills\cv-pdf\scripts\render.ps1 examples\alex-tran\cv-1page.html -MaxPages 1
 ```
+
+## After the CV: test and interview practice
+
+The `test-prep` skill runs mock assessments (MCQ, coding, CSS, a spoken self-introduction), grades your answers and tracks weak topics between sessions. It is for practice only: it refuses to answer a live proctored test.
